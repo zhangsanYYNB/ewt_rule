@@ -5,11 +5,11 @@ import globalGroups from './globalGroups';
 
 export default defineGkdSubscription({
   id: 233,
-  name: 'Subscription',
+  name: 'ewt_rule',
   version: 0,
-  author: 'author',
+  author: 'zhangsanYYNB',
   checkUpdateUrl: './gkd.version.json5',
-  supportUri: 'https://github.com/gkd-kit/subscription-template',
+  supportUri: 'https://github.com/zhangsanYYNB/ewt_rule',
   categories,
   globalGroups,
   apps: await batchImportApps(`${import.meta.dirname}/apps`),

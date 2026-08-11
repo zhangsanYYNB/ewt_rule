@@ -57,4 +57,4 @@ pnpm build
 
 ## 注意
 
-当前仓库沿用订阅模板的元信息，正式对外发布前建议修改 `src/subscription.ts` 中的 `id`、`name`、`author` 和 `supportUri`，避免与其它订阅冲突。
+订阅 `id` 仍沿用订阅模板，正式对外发布前建议在 `src/subscription.ts` 中改为不会与其它订阅冲突的值。
