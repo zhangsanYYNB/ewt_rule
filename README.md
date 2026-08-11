@@ -7,13 +7,21 @@
 在 GKD 中通过「订阅」添加以下地址：
 
 ```txt
-https://raw.githubusercontent.com/zhangsanYYNB/ewt_rule/main/dist/gkd.json5
+https://fastly.jsdelivr.net/gh/zhangsanYYNB/ewt_rule@main/dist/gkd.json5
 ```
 
-大陆网络访问不畅时可使用 jsDelivr 加速：
+jsDelivr 有缓存，更新后可能需要几分钟才会刷新；若仍读到旧版本，可在浏览器打开以下地址清理缓存：
 
 ```txt
-https://fastly.jsdelivr.net/gh/zhangsanYYNB/ewt_rule@main/dist/gkd.json5
+https://purge.jsdelivr.net/gh/zhangsanYYNB/ewt_rule@main/dist/gkd.json5
+```
+
+若该地址不可用，可依次尝试：
+
+```txt
+https://cdn.jsdelivr.net/gh/zhangsanYYNB/ewt_rule@main/dist/gkd.json5
+https://ghproxy.net/https://raw.githubusercontent.com/zhangsanYYNB/ewt_rule/main/dist/gkd.json5
+https://raw.githubusercontent.com/zhangsanYYNB/ewt_rule/main/dist/gkd.json5
 ```
 
 ## 当前规则
